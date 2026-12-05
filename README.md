@@ -6,6 +6,8 @@
 
 Official MCP server for [ClipSwarm](https://clipswarm.ai) (clipswarm.ai), by Margin Systems.
 
+[![ClipSwarm MCP server on Glama](https://glama.ai/mcp/servers/marginsystems/clipswarm-mcp/badges/card.svg)](https://glama.ai/mcp/servers/marginsystems/clipswarm-mcp)
+
 Connect any MCP-compatible AI agent (Claude Code, Claude Desktop, Claude.ai, Cursor, Codex, Windsurf, ChatGPT Connectors) to [ClipSwarm](https://clipswarm.ai) to turn YouTube, Kick, and Twitch streams into captioned vertical shorts, talk directly to ClipSwarm's AI clip editor, schedule social posts, and create public share links.
 
 | | |
@@ -125,6 +127,10 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 - `list_connected_accounts`, `list_schedule`, `schedule_post`, `cancel_post`: Inspect connected social accounts and schedule posts (`schedule_post` previews first until `confirm: true`).
 - `get_stats`: Engagement stats by clip or brand.
 - `set_live_source`: Set where a job's full stream lives, for the creator credit watermark.
+
+## Try it on Glama
+
+ClipSwarm is listed on [Glama](https://glama.ai/mcp/servers/marginsystems/clipswarm-mcp). There you can browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Security & privacy
 
