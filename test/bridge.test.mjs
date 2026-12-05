@@ -121,10 +121,15 @@ describe("clipswarm-mcp stdio bridge", () => {
 });
 
 describe("clipswarm-mcp registry manifests", () => {
-  it("keeps package.json, server.json, .mcp.json, and README aligned with zero em dashes", () => {
+  it("keeps package.json, server.json, plugin manifests, and README aligned with zero em dashes", () => {
     const pkg = JSON.parse(readFileSync(join(PKG_DIR, "package.json"), "utf8"));
     const srv = JSON.parse(readFileSync(join(PKG_DIR, "server.json"), "utf8"));
-    const mcp = JSON.parse(readFileSync(join(PKG_DIR, ".mcp.json"), "utf8"));
+    const dotMcp = JSON.parse(readFileSync(join(PKG_DIR, ".mcp.json"), "utf8"));
+    const mcp = JSON.parse(readFileSync(join(PKG_DIR, "mcp.json"), "utf8"));
+    const glama = JSON.parse(readFileSync(join(PKG_DIR, "glama.json"), "utf8"));
+    const gemini = JSON.parse(readFileSync(join(PKG_DIR, "gemini-extension.json"), "utf8"));
+    const cursorPlugin = JSON.parse(readFileSync(join(PKG_DIR, ".cursor-plugin", "plugin.json"), "utf8"));
+    const claudePlugin = JSON.parse(readFileSync(join(PKG_DIR, ".claude-plugin", "plugin.json"), "utf8"));
     const readme = readFileSync(join(PKG_DIR, "README.md"), "utf8");
 
     assert.equal(pkg.name, "clipswarm-mcp");
@@ -136,7 +141,13 @@ describe("clipswarm-mcp registry manifests", () => {
     assert.equal(srv.packages[0].registryType, "npm");
     assert.equal(srv.packages[0].identifier, pkg.name);
     assert.equal(srv.packages[0].version, pkg.version);
+    assert.equal(dotMcp.mcpServers.clipswarm.url, DEFAULT_MCP_URL);
     assert.equal(mcp.mcpServers.clipswarm.url, DEFAULT_MCP_URL);
+    assert.deepEqual(glama.maintainers, ["marginsystems"]);
+    assert.equal(gemini.version, pkg.version);
+    assert.equal(gemini.mcpServers.clipswarm.httpUrl, DEFAULT_MCP_URL);
+    assert.equal(cursorPlugin.version, pkg.version);
+    assert.equal(claudePlugin.version, pkg.version);
     assert.ok(!readme.includes("—"), "README must not contain em dashes");
   });
 });

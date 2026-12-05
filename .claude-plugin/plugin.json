@@ -1,0 +1,22 @@
+{
+  "name": "clipswarm",
+  "version": "0.1.0",
+  "description": "Official ClipSwarm MCP server: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
+  "author": {
+    "name": "Margin Systems",
+    "url": "https://clipswarm.ai"
+  },
+  "homepage": "https://clipswarm.ai",
+  "repository": "https://github.com/marginsystems/clipswarm-mcp",
+  "license": "MIT",
+  "keywords": [
+    "clipswarm",
+    "video",
+    "clips",
+    "shorts",
+    "youtube",
+    "kick",
+    "twitch",
+    "mcp"
+  ]
+}

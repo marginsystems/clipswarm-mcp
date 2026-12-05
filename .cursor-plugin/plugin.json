@@ -1,0 +1,16 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "clipswarm",
+  "displayName": "ClipSwarm",
+  "description": "Official ClipSwarm MCP server: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
+  "version": "0.1.0",
+  "publisher": "marginsystems",
+  "author": {
+    "name": "Margin Systems",
+    "email": "hello@clipswarm.ai",
+    "url": "https://clipswarm.ai"
+  },
+  "homepage": "https://clipswarm.ai",
+  "repository": "https://github.com/marginsystems/clipswarm-mcp",
+  "license": "MIT"
+}

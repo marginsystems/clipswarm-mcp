@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clipswarm": {
+      "type": "http",
+      "url": "https://clipswarm.ai/v1/mcp"
+    }
+  }
+}

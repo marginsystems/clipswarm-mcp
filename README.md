@@ -1,5 +1,9 @@
 # ClipSwarm MCP
 
+[![npm version](https://img.shields.io/npm/v/clipswarm-mcp.svg)](https://www.npmjs.com/package/clipswarm-mcp)
+[![CI](https://github.com/marginsystems/clipswarm-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/marginsystems/clipswarm-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Official MCP server for [ClipSwarm](https://clipswarm.ai) (clipswarm.ai), by Margin Systems.
 
 Connect any MCP-compatible AI agent (Claude Code, Claude Desktop, Claude.ai, Cursor, Codex, Windsurf, ChatGPT Connectors) to [ClipSwarm](https://clipswarm.ai) to turn YouTube, Kick, and Twitch streams into captioned vertical shorts, talk directly to ClipSwarm's AI clip editor, schedule social posts, and create public share links.
@@ -47,6 +51,12 @@ Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json`):
     }
   }
 }
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/marginsystems/clipswarm-mcp
 ```
 
 ## Local stdio bridge (`npx -y clipswarm-mcp`)
