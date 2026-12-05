@@ -1,0 +1,47 @@
+{
+  "name": "clipswarm-mcp",
+  "version": "0.1.0",
+  "mcpName": "ai.clipswarm/mcp",
+  "description": "Official ClipSwarm (clipswarm.ai) MCP server: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://clipswarm.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marginsystems/clipswarm-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marginsystems/clipswarm-mcp/issues"
+  },
+  "bin": {
+    "clipswarm-mcp": "./bin/clipswarm-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "clipswarm",
+    "video",
+    "clips",
+    "shorts",
+    "tiktok",
+    "reels",
+    "youtube",
+    "kick",
+    "twitch",
+    "ai-agent"
+  ],
+  "scripts": {
+    "test": "node --test test/bridge.test.mjs"
+  }
+}
