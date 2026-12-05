@@ -12,6 +12,7 @@ Connect any MCP-compatible AI agent (Claude Code, Claude Desktop, Claude.ai, Cur
 
 | | |
 | --- | --- |
+| Docs & setup page | [`https://clipswarm.ai/mcp`](https://clipswarm.ai/mcp) |
 | Remote server (OAuth 2.1) | `https://clipswarm.ai/v1/mcp` |
 | Local stdio bridge (API key) | `npx -y clipswarm-mcp` |
 | Official MCP Registry name | `ai.clipswarm/mcp` |
@@ -149,8 +150,10 @@ node bin/clipswarm-mcp.mjs --version
 
 ## Links
 
+- ClipSwarm MCP page: https://clipswarm.ai/mcp
 - ClipSwarm: https://clipswarm.ai
 - Dashboard and API keys: https://clipswarm.ai/dashboard
+- Glama connector: https://glama.ai/mcp/connectors/ai.clipswarm/mcp
 - Issues: https://github.com/marginsystems/clipswarm-mcp/issues
 
 ## License
