@@ -106,7 +106,7 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 - `list_clips`, `read_clips`, `read_transcript`, `review_stream`: Read clips, full transcripts, silence markers, and stream feedback.
 - `add_clips`, `add_clip_range`, `trim_clip`, `render_clip`, `rename_clip`, `set_review`, `remove_clip`: Direct clip cutting, layout, and review controls.
 - `list_caption_words`, `edit_captions`, `fix_captions`, `remember_spelling`, `list_spellings`: Caption word fixes, timing offsets, styling, bleep/blur toggles, and saved spellings.
-- `set_music`, `new_music`: Preview price and configure background music.
+- `set_music`, `new_music`, `remove_music`: Background music and voice only sound, each priced in credits before it runs.
 - `get_copy`, `rewrite_copy`, `write_copy`, `research_tags`, `suggest_posting_plan`: Platform-specific titles, descriptions, hashtags, and suggested post times.
 
 ### Download, share & schedule
@@ -114,7 +114,7 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 - `create_share_link`, `list_share_links`, `revoke_share_link`: Public view-only clip watch pages (`/w/<token>`).
 - `list_connected_accounts`, `list_schedule`, `schedule_post`, `cancel_post`: Inspect connected social accounts and schedule posts (`schedule_post` previews first until `confirm: true`).
 - `get_stats`: Engagement stats by clip or brand.
-- `watch_channel`, `set_live_source`, `focus_live_stream`: Live stream clipping controls.
+- `set_live_source`: Set where a job's full stream lives, for the creator credit watermark.
 
 ## Security & privacy
 
