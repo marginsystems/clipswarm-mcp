@@ -1,6 +1,6 @@
 {
   "name": "clipswarm-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "mcpName": "ai.clipswarm/mcp",
   "description": "Official ClipSwarm (clipswarm.ai) MCP server: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
   "type": "module",

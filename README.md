@@ -111,15 +111,17 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 ### Create & monitor jobs
 - `create_job`: Start clipping a YouTube, Kick, or Twitch VOD/video with optional count, length, instructions, and brand.
 - `get_job`: Read a job's current stage and clip count.
-- `wait_job`: Bounded wait (default 45s, max 90s) that returns as soon as the job becomes `ready` or `failed`.
+- `wait_job`: Bounded wait (default 40s, max 50s, under the 60s an MCP client gives a call) that returns as soon as the job becomes `ready` or `failed`.
 - `list_jobs`, `get_credits`, `list_platforms`, `list_brands`: Inspect account jobs, credit balance, supported platforms, and brands.
 
 ### Inspect & edit clips
-- `ask_editor`: Chat directly with ClipSwarm's built-in vision-capable AI clip editor to inspect frames, resize/reframe layouts (fit, crop, stacked facecam), tighten cuts, fix captions, or rewrite copy in one natural-language turn.
+- `ask_editor`: Chat directly with ClipSwarm's built-in vision-capable AI clip editor to inspect frames, resize/reframe layouts (fit, crop, stacked facecam), tighten cuts, fix captions, or rewrite copy in one natural-language turn. Answers within about 40s: the reply, or `status: "working"` with an ask id while the turn goes on.
+- `wait_editor`: Bounded wait (about 40s) for an `ask_editor` request that answered `status: "working"`, by the threadId and ask id it gave. Free, and it never starts a turn.
 - `list_clips`, `read_clips`, `read_transcript`, `review_stream`: Read clips, full transcripts, silence markers, and stream feedback.
 - `add_clips`, `add_clip_range`, `trim_clip`, `render_clip`, `rename_clip`, `set_review`, `remove_clip`: Direct clip cutting, layout, and review controls.
+- `wait_clips`: Bounded wait (about 40s) for an `add_clips` request that answered `status: "picking"`, by the ask id it gave. Free, and it never picks.
 - `list_caption_words`, `edit_captions`, `fix_captions`, `remember_spelling`, `list_spellings`: Caption word fixes, timing offsets, styling, bleep/blur toggles, and saved spellings.
-- `set_music`, `new_music`, `remove_music`: Background music and voice only sound, each priced in credits before it runs.
+- `set_music`, `new_music`, `remove_music`: Background music and voice only sound. New generated tracks (`set_music`, `new_music`) are priced in credits first and run only when called again with `confirm: true`; a new voice only file (`remove_music`) is priced first and runs only when called again with `confirm: true` and `credits` set to the quote's `totalCredits`. Turning music off, changing only its level, or `remove_music` with `on: false` needs no quote. Turning voice only on again over a file the clip still has reuses that file, charges only the render, and needs no `confirm: true`.
 - `get_copy`, `rewrite_copy`, `write_copy`, `research_tags`, `suggest_posting_plan`: Platform-specific titles, descriptions, hashtags, and suggested post times.
 
 ### Download, share & schedule
