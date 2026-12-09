@@ -1,8 +1,8 @@
 {
   "name": "clipswarm-mcp",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "mcpName": "ai.clipswarm/mcp",
-  "description": "Official ClipSwarm (clipswarm.ai) MCP server: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
+  "description": "Official ClipSwarm (clipswarm.ai) MCP server: turn YouTube, Kick, Twitch, and Rumble streams into captioned vertical shorts, edit clips with an AI editor, schedule social posts, and share watch links.",
   "type": "module",
   "license": "MIT",
   "author": "Margin Systems",

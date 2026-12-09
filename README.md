@@ -156,6 +156,8 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 - `list_clips`, `read_clips`, `read_transcript`, `review_stream`: Read clips, full transcripts, silence markers, and stream feedback.
 - `add_clips`, `add_clip_range`, `trim_clip`, `render_clip`, `rename_clip`, `set_review`, `remove_clip`, `voice_check`: Direct clip cutting (including spliced clips), layout, streamer voice check, and review controls.
 - `wait_clips`: Bounded wait (about 40s) for an `add_clips` request that answered `status: "picking"`, by the ask id it gave. Free, and it never picks.
+- `wait_renders`: Bounded wait (about 40s) for a clip's new files after a trim, layout or caption fix: answers `done` once they are made and the clip check has listened, or what is still being made. Free.
+- `stream_layout`: What the OBS plugin reported about a tracked stream's layout, which clips it frames, and whether a clean facecam track was recorded. Free.
 - `list_caption_words`, `edit_captions`, `fix_captions`: Caption word fixes, timing offsets, styling, and bleep/blur toggles.
 - `set_music`, `new_music`, `remove_music`: Background music and voice only sound. New generated tracks (`set_music`, `new_music`) are priced in credits first and run only when called again with `confirm: true`; a new voice only file (`remove_music`) is priced first and runs only when called again with `confirm: true` and `credits` set to the quote's `totalCredits`. Turning music off, changing only its level, or `remove_music` with `on: false` needs no quote. Turning voice only on again over a file the clip still has reuses that file, charges only the render, and needs no `confirm: true`.
 - `get_copy`, `rewrite_copy`, `write_copy`, `research_tags`, `suggest_posting_plan`: Platform-specific titles, descriptions, hashtags, and suggested post times.
@@ -163,7 +165,7 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 ### Download, share & schedule
 - `get_downloads`: Download URLs and upload copy for every rendered clip and platform.
 - `create_share_link`, `list_share_links`, `revoke_share_link`: Public view-only clip watch pages (`/w/<token>`).
-- `list_connected_accounts`, `list_schedule`, `schedule_post`, `cancel_post`: Inspect connected social accounts and schedule posts (`schedule_post` previews first until `confirm: true`).
+- `list_connected_accounts`, `list_schedule`, `schedule_post`, `cancel_post`: Inspect connected social accounts and schedule posts (`schedule_post` previews first until `confirm: true`, and `at: "now"` posts at once; `list_schedule` lists upcoming posts first, 30 by default and up to 100, with each live post's URL).
 - `get_stats`: Engagement stats by clip or brand.
 - `set_live_source`: Set where a job's full stream lives, for the creator credit watermark.
 

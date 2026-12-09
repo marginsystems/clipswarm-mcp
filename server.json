@@ -4,7 +4,7 @@
   "title": "ClipSwarm (clipswarm.ai)",
   "description": "Official ClipSwarm (clipswarm.ai): streams to captioned shorts, AI clip editor, post scheduling.",
   "websiteUrl": "https://clipswarm.ai",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "repository": {
     "url": "https://github.com/marginsystems/clipswarm-mcp",
     "source": "github"
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "clipswarm-mcp",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "transport": {
         "type": "stdio"
       },
