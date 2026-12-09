@@ -1,6 +1,6 @@
 # Installing ClipSwarm MCP
 
-This file guides AI coding agents (including Cline, Claude Code, Cursor, Windsurf, and Codex) through configuring the official ClipSwarm MCP server (`clipswarm.ai`).
+This file guides AI coding agents (including Google Antigravity, Cline, Claude Code, Cursor, Windsurf, and Codex) through configuring the official ClipSwarm MCP server (`clipswarm.ai`).
 
 ## Option 1: Remote Streamable HTTP with OAuth 2.1 (Recommended)
 
@@ -9,14 +9,40 @@ Use this option when the MCP client supports Remote Streamable HTTP servers and 
 - Server name: `clipswarm`
 - Transport: `streamable-http` (Streamable HTTP)
 - URL: `https://clipswarm.ai/v1/mcp`
+- Server card: `https://clipswarm.ai/.well-known/mcp/server-card.json`
 
-Example `mcpServers` entry:
+Example `mcpServers` entry (Cursor, Claude Desktop):
 
 ```json
 {
   "mcpServers": {
     "clipswarm": {
       "url": "https://clipswarm.ai/v1/mcp"
+    }
+  }
+}
+```
+
+Example `.vscode/mcp.json` (or user `mcp.json`) entry for VS Code:
+
+```json
+{
+  "servers": {
+    "clipswarm": {
+      "type": "http",
+      "url": "https://clipswarm.ai/v1/mcp"
+    }
+  }
+}
+```
+
+Example `mcp_config.json` entry for Google Antigravity:
+
+```json
+{
+  "mcpServers": {
+    "clipswarm": {
+      "serverUrl": "https://clipswarm.ai/v1/mcp"
     }
   }
 }
@@ -61,4 +87,4 @@ Do not hardcode a placeholder key and assume it works: prompt the user for their
 
 1. Verify the stdio bridge starts cleanly: `npx -y clipswarm-mcp --version`.
 2. After configuring the client with either OAuth 2.1 or `CLIPSWARM_API_KEY`, call the read-only tool `list_platforms` or `get_credits` to confirm authentication succeeds.
-3. Full setup guide and tool reference: `https://clipswarm.ai/mcp`.
+3. Full setup guide and tool reference: `https://clipswarm.ai/mcp` (or machine-readable full docs at `https://clipswarm.ai/llms-full.txt`).
