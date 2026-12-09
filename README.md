@@ -8,7 +8,7 @@ Official MCP server for [ClipSwarm](https://clipswarm.ai) (clipswarm.ai), by Mar
 
 [![ClipSwarm MCP server on Glama](https://glama.ai/mcp/servers/marginsystems/clipswarm-mcp/badges/card.svg)](https://glama.ai/mcp/servers/marginsystems/clipswarm-mcp)
 
-Connect any MCP-compatible AI agent (Claude Code, Claude Desktop, Claude.ai, Cursor, Codex, Windsurf, ChatGPT Connectors) to [ClipSwarm](https://clipswarm.ai) to turn YouTube, Kick, and Twitch streams into captioned vertical shorts, talk directly to ClipSwarm's AI clip editor, schedule social posts, and create public share links.
+Connect any MCP-compatible AI agent (Claude Code, Claude Desktop, Claude.ai, Cursor, Codex, Windsurf, ChatGPT Connectors) to [ClipSwarm](https://clipswarm.ai) to turn YouTube, Kick, Twitch and Rumble streams into captioned vertical shorts, talk directly to ClipSwarm's AI clip editor, schedule social posts, and create public share links.
 
 | | |
 | --- | --- |
@@ -109,7 +109,7 @@ codex mcp add clipswarm --env CLIPSWARM_API_KEY=sck_... -- npx -y clipswarm-mcp
 Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`) for safe client approval prompts.
 
 ### Create & monitor jobs
-- `create_job`: Start clipping a YouTube, Kick, or Twitch VOD/video with optional count, length, instructions, and brand.
+- `create_job`: Start clipping a YouTube video, a Kick, Twitch or Rumble VOD, or a Kick or Twitch clip, with optional count, length, instructions, and brand.
 - `get_job`: Read a job's current stage and clip count.
 - `wait_job`: Bounded wait (default 40s, max 50s, under the 60s an MCP client gives a call) that returns as soon as the job becomes `ready` or `failed`.
 - `list_jobs`, `get_credits`, `list_platforms`, `list_brands`: Inspect account jobs, credit balance, supported platforms, and brands.
