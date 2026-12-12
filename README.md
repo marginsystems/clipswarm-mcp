@@ -151,7 +151,7 @@ Every tool includes MCP tool annotations (`readOnlyHint`, `destructiveHint`, `id
 - `remember_spelling`, `list_spellings`: Save custom spellings for names, handles, and terms so captions spell them accurately on future jobs.
 
 ### Inspect & edit clips
-- `ask_editor`: Chat directly with ClipSwarm's built-in vision-capable AI clip editor to inspect frames, resize/reframe layouts (fit, crop, stacked facecam), tighten cuts, add meme edits (punch-ins, shakes, pop text, stickers, custom GIFs, sound effects), fix captions, or rewrite copy in one natural-language turn. Answers within about 40s: the reply, or `status: "working"` with an ask id while the turn goes on.
+- `ask_editor`: Chat directly with ClipSwarm's built-in vision-capable AI clip editor to inspect frames, resize/reframe layouts (fit, crop, stacked facecam, each looked at on the clip's own footage before it renders), tighten cuts, add meme edits (punch-ins, shakes, pop text, stickers, custom GIFs, sound effects), fix captions, or rewrite copy in one natural-language turn. Answers within about 40s: the reply, or `status: "working"` with an ask id while the turn goes on.
 - `wait_editor`: Bounded wait (about 40s) for an `ask_editor` request that answered `status: "working"`, by the threadId and ask id it gave. Free, and it never starts a turn.
 - `list_clips`, `read_clips`, `read_transcript`, `review_stream`: Read clips, full transcripts, silence markers, and stream feedback.
 - `add_clips`, `add_clip_range`, `trim_clip`, `render_clip`, `rename_clip`, `set_review`, `remove_clip`, `voice_check`: Direct clip cutting (including spliced clips), layout, streamer voice check, and review controls.
