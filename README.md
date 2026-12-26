@@ -196,6 +196,7 @@ node bin/clipswarm-mcp.mjs --version
 - MCP Server Card: https://clipswarm.ai/.well-known/mcp/server-card.json
 - Dashboard and API keys: https://clipswarm.ai/dashboard
 - Glama connector: https://glama.ai/mcp/connectors/ai.clipswarm/mcp
+- [ClipSwarm setup steps and example requests on MCP Server List](https://mcpserverlist.dev/servers/clipswarm)
 - Issues: https://github.com/marginsystems/clipswarm-mcp/issues
 
 ## License
